@@ -1,0 +1,69 @@
+# Dependencies
+node_modules/
+*.lock
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Build artifacts
+dist/
+build/
+.next/
+out/
+
+# Runtime
+*.log
+logs/
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.c9/
+*.sublime-workspace
+
+# Testing
+.nyc_output/
+.jest_output/
+coverage/
+.mocha_output/
+
+# Database
+*.sqlite
+*.sqlite3
+*.db
+
+# Cache
+.cache/
+.parcel-cache/
+.next/
+.turbo/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+.dockerignore
+
+# Models
+models/
+*.bin
+*.pt
+*.onnx
+
+# Temporary
+tmp/
+temp/
+.tmp/

@@ -1,0 +1,46 @@
+{
+  "name": "bebeai",
+  "version": "1.0.0",
+  "description": "Open-source, enterprise-ready AI platform",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend",
+    "mobile",
+    "desktop",
+    "plugins",
+    "ai-models",
+    "voice",
+    "vision",
+    "search"
+  ],
+  "scripts": {
+    "install-all": "npm install && npm install --workspaces",
+    "dev": "npm run dev --workspaces",
+    "build": "npm run build --workspaces",
+    "start": "npm run start --workspaces",
+    "test": "npm run test --workspaces",
+    "lint": "npm run lint --workspaces",
+    "migrate": "npm run migrate --workspace=backend",
+    "docker:build": "docker-compose build",
+    "docker:up": "docker-compose up -d",
+    "docker:down": "docker-compose down",
+    "docker:logs": "docker-compose logs -f"
+  },
+  "keywords": [
+    "ai",
+    "chat",
+    "voice",
+    "vision",
+    "collaboration",
+    "enterprise",
+    "open-source"
+  ],
+  "author": "BebeAI Community",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "eslint": "^8.0.0",
+    "prettier": "^3.0.0"
+  }
+}
