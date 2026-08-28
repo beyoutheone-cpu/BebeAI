@@ -1,0 +1,29 @@
+{
+  "name": "bebeai-voice",
+  "version": "1.0.0",
+  "description": "Voice Processing for BebeAI",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "nodemon --exec ts-node src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "test": "jest"
+  },
+  "dependencies": {
+    "openai": "^4.6.0",
+    "node-wav": "^0.0.2",
+    "axios": "^1.5.0",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "multer": "^1.4.5-lts.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.1.6",
+    "@types/node": "^20.4.2",
+    "@types/express": "^4.17.17",
+    "@types/multer": "^1.4.7",
+    "ts-node": "^10.9.1",
+    "jest": "^29.6.2",
+    "ts-jest": "^29.1.1"
+  }
+}
